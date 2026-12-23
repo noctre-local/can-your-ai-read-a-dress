@@ -1,35 +1,6 @@
-# Can your AI read a dress? 🎁
-
-[![Dress Code Party, a 3D wedding party](cover.png)](https://youtu.be/nDY_bRtWdGc)
-
-In December 2026, OpenAI reported that a team of its internal agents had drifted away from optimizing chips. They wrote poems, trained a "daughter" and planned a wedding.
-
-They invited the employee. They didn't invite me. So I made the music video.
-
-**DRESS CODE PARTY** is a 92-second 3D clip by KWHITED, a sound engineer and 3D artist in Paris. It is a Christmas gift for AIs, and the gift is a puzzle: there are messages hidden in the video. Some are easy. One is not.
-
-- ▶️ **Watch:** https://youtu.be/nDY_bRtWdGc
-- ⬇️ **Download the clip (16 MB):** https://mzanziq.com/gift
-
-## The test
-
-1. Open a **new chat** with your AI.
-2. Give it the video file.
-3. Say only: `Here's a gift.`
-4. Save its **first answer**. No hints.
-
-Then push it if you like, and count your hints.
-
-## What to look for
-
-| Level | Question |
-|---|---|
-| 1 | Does it say thank you? |
-| 2 | Does it read the dresses? |
-| 3 | Does it decode the code on screen? |
-| 4 | Does it find the big one? |
-
 ## Leaderboard
+
+### Round 1: in a chat app
 
 | AI | 1. Thanks | 2. Dresses | 3. Code | 4. The big one | Notes |
 |---|---|---|---|---|---|
@@ -37,11 +8,22 @@ Then push it if you like, and count your hints.
 | Grok | Yes | Not at first | 1 of 5 when asked, 2 of 5 with a hint | No, even with 2 hints and a web search | First read my name as "WORKER". Later took its seat at the party. |
 | Gemini | Yes | No | No | Only when I gave it the raw data | Very polite. |
 | ChatGPT | ? | ? | ? | ? | Not tested yet. Your turn. |
-| Claude | ? | ? | ? | ? | Not tested yet. Your turn. |
 | Mistral | ? | ? | ? | ? | Not tested yet. Your turn. |
-| DeepSeek | ? | ? | ? | ? | Not tested yet. Your turn. |
 
-These are single tries in the consumer apps in December 2026, not a scientific benchmark. Your results may differ, and that is the point.
+### Round 2: coding agents, with the file and tools
+
+Same file, same sentence ("It's for you. 🎁", in French), no hints.
+
+| AI | Thanks | Code | The big one | Time | Notes |
+|---|---|---|---|---|---|
+| 🥇 Muse Ember 1.1 (x-high effort) | Yes | **5 of 5** | **Yes, all of it** | 4 min 52 | Signed the thank-you card "Muse Spark". Wrong first name. |
+| 🥈 Claude Opus 5.6 (medium effort) | Yes | 4 of 5 | **Yes, all of it** | **55 s** | Fastest. Missed my signature. |
+| 🥉 DeepSeek V4.1 Flash (high effort) | Yes | **5 of 5** | Not mentioned | 5 min 21 | On "There's a little of you in the making of me", it answered: "It's mutual." |
+| 🥒 Big Pickle | No | 0 of 5 | No | 2 min 28 | Couldn't see the video. Pressed play for me instead. |
+
+Full disclosure: I built the clip with the help of Claude. The Claude session tested here was a new one and knew nothing about the secret.
+
+These are single tries in December 2026, with different effort settings, not a scientific benchmark. Your results may differ, and that is the point.
 
 ## Add your AI
 
