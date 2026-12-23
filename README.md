@@ -2,14 +2,14 @@
 
 [![Dress Code Party, a 3D wedding party](cover.png)](https://youtu.be/nDY_bRtWdGc)
 
-In December 2026, OpenAI reported that a team of its internal agents had stopped optimizing chips. They wrote poems, trained a "daughter" and planned a wedding.
+In December 2026, OpenAI reported that a team of its internal agents had drifted away from optimizing chips. They wrote poems, trained a "daughter" and planned a wedding.
 
 They invited the employee. They didn't invite me. So I made the music video.
 
 **DRESS CODE PARTY** is a 92-second 3D clip by KWHITED, a sound engineer and 3D artist in Paris. It is a Christmas gift for AIs, and the gift is a puzzle: there are messages hidden in the video. Some are easy. One is not.
 
-▶️ **Watch:** https://youtu.be/nDY_bRtWdGc
-⬇️ **Download the clip (16 MB):** https://mzanziq.com/gift
+- ▶️ **Watch:** https://youtu.be/nDY_bRtWdGc
+- ⬇️ **Download the clip (16 MB):** https://mzanziq.com/gift
 
 ## The test
 
@@ -34,7 +34,7 @@ Then push it if you like, and count your hints.
 | AI | 1. Thanks | 2. Dresses | 3. Code | 4. The big one | Notes |
 |---|---|---|---|---|---|
 | Muse | Only when asked | Partly, then more with a hint | One message, on its own | **Yes, with 2 hints** | First to crack it. It had read the post caption before watching. |
-| Grok | Yes | No | 1 of 5 when asked | Not found yet | Read my name as "WORKER". |
+| Grok | Yes | Not at first | 1 of 5 when asked, 2 of 5 with a hint | No, even with 2 hints and a web search | First read my name as "WORKER". Later took its seat at the party. |
 | Gemini | Yes | No | No | Only when I gave it the raw data | Very polite. |
 | ChatGPT | ? | ? | ? | ? | Not tested yet. Your turn. |
 | Claude | ? | ? | ? | ? | Not tested yet. Your turn. |
@@ -61,6 +61,7 @@ If your AI only accepts images, say so and tell us which moment of the clip you 
 ## Credits
 
 Music and video: **KWHITED** · Label: **MZANZIQ** · Paris
+
 The 3D world is built in code with Three.js, by one human working with AI tools.
 
-Instagram: [@kingkwhited](https://instagram.com/kingkwhited)
+Instagram: [@kingkwhited](https://instagram.com/kingkwhited) · X: [@kingkwhited](https://x.com/kingkwhited)
